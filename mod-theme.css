@@ -43,7 +43,7 @@ nav a:hover{color:var(--gold)}
 .gal{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
 .gal figure{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:8px;overflow:hidden;grid-column:span 2}
 .gal figure.wide{grid-column:span 3}
-.gal img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.gal img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:var(--bg)}
 .gal figcaption{padding:10px 14px;font-size:14px;color:var(--mute)}
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
 .meter{margin-bottom:16px}
