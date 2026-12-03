@@ -17,6 +17,7 @@ ul {
 }
 li { min-width: 0; }
 a {
+  position: relative;
   display: flex;
   height: 100%;
   min-height: 8.65rem;
@@ -38,3 +39,17 @@ a {
 a:hover { background: #243744; text-decoration: underline; text-underline-offset: .2em; }
 a:focus-visible { outline: 3px solid #ffcf82; outline-offset: 2px; }
 img { display: block; max-width: 100%; height: auto; aspect-ratio: 1; object-fit: contain; }
+
+.mod-status {
+  position: absolute;
+  inset-block-start: .63rem;
+  inset-inline-end: .22rem;
+  font-size: .65rem;
+  font-weight: 750;
+  line-height: 1;
+  white-space: nowrap;
+  transform: rotate(45deg);
+}
+.mod-status--wip { color: #ff8585; }
+.mod-status--live { color: #85e6a1; }
+.mod-status--alpha { color: #ffe082; }
