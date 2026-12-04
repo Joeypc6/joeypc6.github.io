@@ -53,3 +53,51 @@ img { display: block; max-width: 100%; height: auto; aspect-ratio: 1; object-fit
 .mod-status--wip { color: #ff8585; }
 .mod-status--live { color: #85e6a1; }
 .mod-status--alpha { color: #ffe082; }
+
+.catalog-filters { display: none; }
+
+@supports selector(main:has(input:checked)) {
+  .catalog-filters {
+    display: block;
+    margin: 0 0 1rem;
+    padding: 0;
+    border: 0;
+  }
+  .catalog-filters legend {
+    margin-block-end: .4rem;
+    padding: 0;
+    color: #c5d3dc;
+    font-size: .82rem;
+  }
+  .catalog-filter-options { display: flex; flex-wrap: wrap; gap: .4rem; }
+  .catalog-filter-options label {
+    display: inline-flex;
+    min-height: 2.75rem;
+    align-items: center;
+    gap: .45rem;
+    padding: 0 .7rem;
+    color: inherit;
+    background: #192731;
+    border: 1px solid #354955;
+    border-radius: .55rem;
+    cursor: pointer;
+    font-size: .9rem;
+    font-weight: 650;
+  }
+  .catalog-filter-options input { margin: 0; accent-color: #ffcf82; }
+  .catalog-filter-options label:hover { background: #243744; }
+  .catalog-filter-options label:has(input:checked) {
+    background: #243744;
+    border-color: #ffcf82;
+  }
+  .catalog-filter-options label:has(input:focus-visible) {
+    outline: 3px solid #ffcf82;
+    outline-offset: 2px;
+  }
+
+  main:has(input[name="status"][value="live"]:checked) .catalog-grid > li:not(:has(.mod-status--live)),
+  main:has(input[name="status"][value="wip"]:checked) .catalog-grid > li:not(:has(.mod-status--wip)),
+  main:has(input[name="status"][value="alpha"]:checked) .catalog-grid > li:not(:has(.mod-status--alpha)) {
+    display: none;
+  }
+}

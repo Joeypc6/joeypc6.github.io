@@ -5,11 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101820">
   <title>Sunrise Mod Ports by Joeypc6</title>
-  <link rel="stylesheet" href="catalog.css?v=2">
+  <link rel="stylesheet" href="catalog.css?v=3">
 </head>
 <body>
   <main aria-label="Sunrise mod ports">
-    <ul>
+    <fieldset class="catalog-filters">
+      <legend>Filter by status</legend>
+      <div class="catalog-filter-options">
+        <label><input type="radio" name="status" value="all" checked><span>All</span></label>
+        <label><input type="radio" name="status" value="live"><span>Live</span></label>
+        <label><input type="radio" name="status" value="wip"><span>WIP</span></label>
+        <label><input type="radio" name="status" value="alpha"><span>Alpha</span></label>
+      </div>
+    </fieldset>
+    <ul class="catalog-grid">
       <li><a href="/AE2-Sunrise/"><span class="mod-status mod-status--live">Live</span><img src="/AE2-Sunrise/site/icon.png" alt="" width="72" height="72"><span>AE2</span></a></li>
       <li><a href="/AdventureBackpack-Sunrise/"><span class="mod-status mod-status--wip">WIP</span><img src="/AdventureBackpack-Sunrise/images/icon.png" alt="" width="72" height="72"><span>Adventure Backpack</span></a></li>
       <li><a href="/Apotheosis-Sunrise/"><span class="mod-status mod-status--wip">WIP</span><img src="/Apotheosis-Sunrise/images/icon.png" alt="" width="72" height="72"><span>Apotheosis</span></a></li>
