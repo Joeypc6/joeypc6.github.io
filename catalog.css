@@ -101,3 +101,4 @@ img { display: block; max-width: 100%; height: auto; aspect-ratio: 1; object-fit
     display: none;
   }
 }
+.catalog-legend { margin: .6rem 0 0; color: #b8c7d1; font-size: .85rem; line-height: 1.4; }
