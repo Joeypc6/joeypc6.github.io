@@ -14,15 +14,18 @@
   <nav><div class="wrap">
     <b><img src="images/icon.png" alt="">Apothic Attributes</b>
     <a href="#features">Features</a>
+    <a href="#perf">Performance</a>
+    <a href="#known-issues">Known issues</a>
     <a href="#about">About</a>
     <a href="https://github.com/Shadows-of-Fire/Apothic-Attributes">GitHub</a>
     <a href="#all-ports">All Sunrise ports</a>
   </div></nav>
   <main>
     <header class="hero band"><div class="wrap">
-      <span class="tag">Work in progress</span>
+      <span class="tag">Partial port in development</span>
       <h1>Apothic Attributes</h1>
       <p class="lede">The attributes and status effects that underpin the Apotheosis family.</p>
+      <p class="note" id="parity">Parity: 15% of the Java mod (audited 2026-12-05) · <a href="PARITY.md">PARITY.md</a></p>
       <div class="cta">
         <a class="btn main" href="https://github.com/Shadows-of-Fire/Apothic-Attributes">Upstream on GitHub</a>
         <a class="btn ghost" href="https://playsunrise.net">Get Sunrise</a>
@@ -36,9 +39,11 @@
         <div class="card"><h3>Shared library</h3><p>Expose attribute and effect behavior for compatible mods.</p></div>
       </div>
     </div></section>
+    <section class="band" id="perf"><div class="wrap prose"><h2>Performance</h2><p class="note">Not measured.</p></div></section>
+    <section class="band" id="known-issues"><div class="wrap prose"><h2>Known issues</h2><ul><li>cold_damage: Hit hooks can&#x27;t deal a second hit or write entities (missing Sunrise API; no issue filed yet).</li><li>crit_chance: In game: chance 1 crits as Java; the roll uses the level random, not the victim&#x27;s, and the crit particle isn&#x27;t sent.</li><li>crit_damage: In game: 2.0 doubles the hit; Java&#x27;s vanilla-crit multiplier is left out (no attacker in the crit hook).</li><li>current_hp_damage: Hit hooks can&#x27;t deal a second hit (missing Sunrise API; no issue filed yet).</li><li>dodge_chance: Projectile dodge uses Java&#x27;s seed; melee dodge uses an approximate range and sends no smoke; no test.</li><li>fire_damage: Hit hooks can&#x27;t deal a second hit or set fire (missing Sunrise API; no issue filed yet).</li><li>life_steal: Hit hooks can&#x27;t heal the attacker (missing Sunrise API; no issue filed yet).</li><li>overheal: No way to write absorption or raise the maximum absorption (missing Sunrise API; no issue filed yet).</li><li>prot_pierce: The engine caps protection at 20 points before the mod sees it, so values above 20 differ.</li><li>prot_shred: Same cap as prot_pierce.</li><li>Protection formula: Exact below 20 protection points; the engine clamps above.</li><li>Trident hit damage (ThrownTridentMixin): No hook on the trident&#x27;s hit damage (missing Sunrise API; no issue filed yet).</li><li>Auxiliary damage tracker and hurt-time reset (AuxDmgTracker): Invulnerable time and last-hurt values aren&#x27;t reachable (missing Sunrise API; no issue filed yet).</li><li>Piercing arrows ignore dodged entities (MC-9370 fix): No write access to an arrow&#x27;s ignored-entity list (missing Sunrise API; no issue filed yet).</li><li>Bleeding: In game: 2 damage every 40 ticks bypassing armor, as Java; the damage source has no attacker.</li><li>Detonation: Effect ticks can&#x27;t read or reset fire ticks or spawn particles (missing Sunrise API; no issue filed yet).</li><li>Flying: No creative-flight attribute (missing Sunrise API; no issue filed yet).</li><li>Negative Armor Factor: Fixed at the Java default 0.015; not configurable.</li><li>Attribute and /attribute command use of mod attributes: /attribute and item attribute modifiers can&#x27;t name mod attributes (engine bug) (missing Sunrise API; no issue filed yet).</li><li>32 more features are not implemented yet.</li></ul><p>10 more features are untested, so not counted as working. See <a href="PARITY.md">PARITY.md</a>.</p></div></section>
     <section class="band" id="about"><div class="wrap prose">
       <h2>About</h2>
-      <p>This Sunrise port is in development. There is no public download yet. The original Apothic Attributes is by Shadows of Fire.</p>
+      <p>This Sunrise port of Apothic Attributes, by Shadows of Fire, is in development. It targets Sunrise Dev 814d486 (2026-12-02) and is a native Rust package. It registers the 21 attributes and 7 effects and runs Java&#x27;s armor and protection math, armor pierce and shred, crits, healing received, Sundering, Bleeding, Grievous Wounds and Bursting Vitality. Unit tests and 13 in-game checks pass. Potions, the attributes screen, config and commands are not ported yet. There is no public download yet.</p>
       <p>Explore the other modules in the port series. <a href="/Apotheosis-Sunrise/">Apotheosis</a> ? <a href="/ApothicEnchanting-Sunrise/">Apothic Enchanting</a> ? <a href="/ApothicSpawners-Sunrise/">Apothic Spawners</a></p>
     </div></section>
   </main>

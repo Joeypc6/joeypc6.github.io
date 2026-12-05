@@ -14,15 +14,18 @@
   <nav><div class="wrap">
     <b><img src="images/icon.png" alt="">Apothic Enchanting</b>
     <a href="#features">Features</a>
+    <a href="#perf">Performance</a>
+    <a href="#known-issues">Known issues</a>
     <a href="#about">About</a>
     <a href="https://github.com/Shadows-of-Fire/Apothic-Enchanting">GitHub</a>
     <a href="#all-ports">All Sunrise ports</a>
   </div></nav>
   <main>
     <header class="hero band"><div class="wrap">
-      <span class="tag">Work in progress</span>
+      <span class="tag">Early port in development</span>
       <h1>Apothic Enchanting</h1>
       <p class="lede">An overhaul of the enchanting table, its shelves and the enchantments you can discover.</p>
+      <p class="note" id="parity">Parity: 2% of the Java mod (audited 2026-12-05) · <a href="PARITY.md">PARITY.md</a></p>
       <div class="cta">
         <a class="btn main" href="https://github.com/Shadows-of-Fire/Apothic-Enchanting">Upstream on GitHub</a>
         <a class="btn ghost" href="https://playsunrise.net">Get Sunrise</a>
@@ -36,9 +39,11 @@
         <div class="card"><h3>New enchantments</h3><p>Bring the module?s additional enchantments to Sunrise.</p></div>
       </div>
     </div></section>
+    <section class="band" id="perf"><div class="wrap prose"><h2>Performance</h2><p class="note">Not measured.</p></div></section>
+    <section class="band" id="known-issues"><div class="wrap prose"><h2>Known issues</h2><ul><li>Berserker&#x27;s Fury, Boon of the Earth, Chainsaw, Chromatic, Crescendo of Bolts, Growth Serum, Knowledge of the Ages, Life Mending, Miner&#x27;s Fervor, Nature&#x27;s Blessing, Rebounding, Reflective Defenses, Scavenger, Stable Footing, Tempting, Worker Exploitation: Mods can&#x27;t register enchantment effect component types (missing Sunrise API; no issue filed yet).</li><li>Protection and Sharpness lose their exclusive sets: A package can&#x27;t replace vanilla enchantment data; tested in game, still exclusive (missing Sunrise API; no issue filed yet).</li><li>Exponential level-based value type: Mods can&#x27;t register level-based value types (missing Sunrise API; no issue filed yet).</li><li>83 more features are not implemented yet.</li></ul><p>5 more features are untested, so not counted as working. See <a href="PARITY.md">PARITY.md</a>.</p></div></section>
     <section class="band" id="about"><div class="wrap prose">
       <h2>About</h2>
-      <p>This Sunrise port is in development. There is no public download yet. The original Apothic Enchanting is by Shadows of Fire.</p>
+      <p>This Sunrise port of Apothic Enchanting, by Shadows of Fire, is in development. It targets Sunrise Dev 814d486 (2026-12-02), is a native Rust package and needs the Apothic Attributes port. So far it has the Max Eterna attribute, four of the twenty enchantments, the enchantment and damage-type tags, and Java&#x27;s table-stat math (unit-tested). The shelves, enchanting tables, library, tomes and the other sixteen enchantments are not ported yet. There is no public download yet.</p>
       <p>Explore the other modules in the port series. <a href="/Apotheosis-Sunrise/">Apotheosis</a> ? <a href="/ApothicAttributes-Sunrise/">Apothic Attributes</a> ? <a href="/ApothicSpawners-Sunrise/">Apothic Spawners</a></p>
     </div></section>
   </main>
