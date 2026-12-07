@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="description" content="Foundry Settlements: a colony simulator for Sunrise. Colonists build, work, eat, get hurt, heal and remember, in drawn MineColonies-style windows.">
+  <title>Foundry Settlements for Sunrise</title>
+  <link rel="icon" href="images/icon.png">
+  <meta property="og:title" content="Foundry Settlements for Sunrise">
+  <meta property="og:description" content="A colony simulator for Sunrise: builders, research, prisons, a full body and medical system, and drawn colony windows.">
+  <meta property="og:image" content="https://joeypc6.github.io/FoundrySettlements-Sunrise/images/finished-residence-wide.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&amp;family=IBM+Plex+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/mod-theme.css">
+  <style>
+    .hero{background-image:url(images/finished-residence-wide.jpg)}
+    .gal a{display:block}
+    .gal figure{cursor:zoom-in}
+    dialog{border:1px solid var(--line);border-radius:8px;padding:0;background:var(--bg);max-width:min(96vw,1600px)}
+    dialog img{display:block;max-width:100%;max-height:90vh}
+    dialog::backdrop{background:rgba(0,0,0,.8)}
+  </style>
+</head>
+<body>
+  <nav><div class="wrap">
+    <b><img src="images/icon.png" alt="">Foundry Settlements</b>
+    <a href="#features">Features</a>
+    <a href="#screens">Screenshots</a>
+    <a href="#status">Status</a>
+    <a href="#about">About</a>
+    <a href="#all-ports">All Sunrise mods</a>
+  </div></nav>
+  <main>
+    <header class="hero band"><div class="wrap">
+      <span class="tag">In development</span>
+      <h1>Foundry <span>Settlements</span></h1>
+      <p class="lede">A colony simulator for Sunrise. Found a town, and your colonists build it, work it, eat, get hurt, heal and remember what happened to them.</p>
+      <p class="note">57 of 94 planned features done, 37 more partly working (2026-12-07). No public download yet.</p>
+      <div class="cta">
+        <a class="btn main" href="#screens">See the screenshots</a>
+        <a class="btn ghost" href="https://playsunrise.net">Get Sunrise</a>
+      </div>
+    </div></header>
+
+    <section class="band" id="features"><div class="wrap">
+      <h2>What it does</h2>
+      <div class="feat">
+        <div class="card"><h3>Builders that finish</h3><p>Place a hut and a builder clears the ground and builds it block by block from the blueprint. A level-1 builder finishes a residence in about 13 minutes; better builders work faster.</p></div>
+        <div class="card"><h3>Drawn colony windows</h3><p>Town hall, huts, research, work orders, rooms, stock, trade and prison are book-style windows with tabs, lists and buttons, built on MineColonies' window art.</p></div>
+        <div class="card"><h3>Research tree</h3><p>All 217 MineColonies research topics plus a Foundry branch (Masonry, Metallurgy, Husbandry, Medicine, Logistics), researched at the university.</p></div>
+        <div class="card"><h3>Bodies and medicine</h3><p>Every colonist has a full body down to fingers and toes. Wounds bleed and get infected; doctors carry the downed to bed, treat them and run surgery orders.</p></div>
+        <div class="card"><h3>Prisons and factions</h3><p>Capture raiders, lock them in cells, persuade, recruit, release or execute them. Guests can be arrested; factions remember what you did.</p></div>
+        <div class="card"><h3>Rooms, comfort and food</h3><p>Rooms are scanned for beauty, cleanliness, warmth and size. Food and body parts rot unless kept in an ice box; colonists clean up messes.</p></div>
+        <div class="card"><h3>Moods and memories</h3><p>Colonists mourn deaths, notice corpses, and react to rescues, banishments and losses. Graves and an undertaker deal with the dead.</p></div>
+        <div class="card"><h3>Permissions and multiplayer</h3><p>Ranks decide who may enter, build, open containers or manage huts. Every click is checked on the server.</p></div>
+        <div class="card"><h3>Gore setting</h3><p>A per-player option: blood and body parts can show raw or as neutral stains and sealed cases. Gameplay is the same either way.</p></div>
+      </div>
+    </div></section>
+
+    <section class="band" id="screens"><div class="wrap">
+      <h2>Screenshots</h2>
+      <p class="note">All taken in game on Sunrise during testing, 2026-12-07. Click one to enlarge.</p>
+      <div class="gal">
+        <figure class="wide"><img src="images/finished-residence-wide.jpg" alt="A finished timber and stone residence, built by a colonist" loading="lazy"><figcaption>A residence the builder finished on its own: 508 blocks, about 13 minutes.</figcaption></figure>
+        <figure class="wide"><img src="images/finished-residence.jpg" alt="Front of the residence with a double door and a wall torch" loading="lazy"><figcaption>The front: stone surround, double door, torch, full stair roof.</figcaption></figure>
+        <figure class="wide"><img src="images/townhall-overview.jpg" alt="Town hall overview window" loading="lazy"><figcaption>Town hall overview: colonists, happiness, food, beds, research, recent events.</figcaption></figure>
+        <figure class="wide"><img src="images/research-tree.jpg" alt="Research tree window" loading="lazy"><figcaption>Research: Civilian, Combat, Technology and Foundry branches.</figcaption></figure>
+        <figure><img src="images/townhall-citizens-body-sheet.jpg" alt="Citizens list" loading="lazy"><figcaption>Citizens list.</figcaption></figure>
+        <figure><img src="images/townhall-permissions.jpg" alt="Permissions window" loading="lazy"><figcaption>Ranks and what each may do.</figcaption></figure>
+        <figure><img src="images/prison-window.jpg" alt="Prison window" loading="lazy"><figcaption>Prison: faction, guilt, resistance, mood, actions.</figcaption></figure>
+        <figure><img src="images/body-sheet-fingers-toes.jpg" alt="Body sheet with fingers and toes" loading="lazy"><figcaption>Body sheet, down to each finger and toe.</figcaption></figure>
+        <figure><img src="images/operations-window.jpg" alt="Operations window" loading="lazy"><figcaption>Surgery orders.</figcaption></figure>
+        <figure><img src="images/hut-window-builder.jpg" alt="Builder hut window" loading="lazy"><figcaption>Builder hut.</figcaption></figure>
+        <figure><img src="images/work-orders.jpg" alt="Work orders window" loading="lazy"><figcaption>Work orders and requests.</figcaption></figure>
+        <figure><img src="images/room-window-residence.jpg" alt="Rooms window" loading="lazy"><figcaption>Rooms: beauty, cleanliness, warmth, value.</figcaption></figure>
+        <figure><img src="images/trade-window.jpg" alt="Trade window" loading="lazy"><figcaption>Trading with a visiting caravan.</figcaption></figure>
+        <figure><img src="images/stock-window.jpg" alt="Stock window" loading="lazy"><figcaption>Colony stock.</figcaption></figure>
+        <figure><img src="images/placed-part-block.jpg" alt="A body part placed as a block in a sealed case" loading="lazy"><figcaption>Body parts are placed as blocks (gore off: sealed case).</figcaption></figure>
+      </div>
+    </div></section>
+
+    <section class="band" id="status"><div class="wrap prose">
+      <h2>Status</h2>
+      <dl class="status">
+        <dt>Version</dt><dd>0.1.0, in development</dd>
+        <dt>Features</dt><dd>57 of 94 done, 37 partly working</dd>
+        <dt>Tests</dt><dd>1,137 automated tests, plus in-game test rounds on Sunrise</dd>
+        <dt>Download</dt><dd>Not yet released</dd>
+      </dl>
+      <h3>Known gaps</h3>
+      <ul>
+        <li>Raids don't exist yet, so raider kidnappings and raider deaths have nothing to trigger them.</li>
+        <li>The per-player gore models wait for the next Sunrise build; until then everyone sees the neutral style.</li>
+        <li>Corpses don't switch with the gore setting yet.</li>
+      </ul>
+    </div></section>
+
+    <section class="band" id="about"><div class="wrap prose">
+      <h2>About</h2>
+      <p>Foundry Settlements is a colony mod for <a href="https://playsunrise.net">Sunrise</a> by Joeypc6. Its buildings, windows and research follow <a href="https://github.com/ldtteam/minecolonies">MineColonies</a> by ldtteam, and it contains files copied from MineColonies, so it is licensed under the GNU GPL version 3. Its colonist simulation (bodies, moods, rooms, temperature, food) is inspired by colony-sim games.</p>
+    </div></section>
+  </main>
+  <dialog id="zoom"><img alt=""></dialog>
+  <footer class="band" id="all-ports"><div class="wrap">
+    <span>Foundry Settlements for Sunrise by Joeypc6</span>
+    <span><a href="/">All Sunrise mods</a> · Built for <a href="https://playsunrise.net">Sunrise</a></span>
+  </div></footer>
+  <script>
+    const d=document.getElementById('zoom'),z=d.querySelector('img');
+    document.querySelectorAll('.gal img').forEach(i=>i.addEventListener('click',()=>{z.src=i.src;z.alt=i.alt;d.showModal()}));
+    d.addEventListener('click',()=>d.close());
+  </script>
+</body>
+</html>
