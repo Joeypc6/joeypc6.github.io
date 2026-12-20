@@ -23,9 +23,21 @@
     .parts{list-style:none;display:flex;flex-wrap:wrap;gap:10px;padding:0;margin:.5rem 0 1.2rem}
     .parts li{width:84px;text-align:center;font-size:.8rem}
     .parts img{image-rendering:pixelated;display:block;margin:0 auto 4px;background:rgba(255,255,255,.06);border-radius:6px;padding:6px}
-    dialog{border:1px solid var(--line);border-radius:8px;padding:0;background:var(--bg);max-width:min(96vw,1600px)}
-    dialog img{display:block;max-width:100%;max-height:90vh}
-    dialog::backdrop{background:rgba(0,0,0,.8)}
+    .gal figure.full{grid-column:1/-1}
+    #screens h3{margin-top:2.25rem}
+    #screens h3 + .note{margin-bottom:14px}
+    .gal img:focus-visible{outline:3px solid var(--gold);outline-offset:-3px}
+    dialog{border:1px solid var(--line);border-radius:8px;padding:0;background:var(--panel);color:var(--ink);width:min(94vw,1400px);max-width:none;max-height:96vh;overflow:auto}
+    dialog::backdrop{background:rgba(0,0,0,.85)}
+    dialog figure{margin:0}
+    dialog img{display:block;width:100%;height:min(76vh,calc(min(94vw,1400px)*.5625));object-fit:contain;background:var(--bg)}
+    dialog figcaption{padding:12px 16px 0;min-height:3.4em}
+    .zbar{display:flex;align-items:center;gap:10px;padding:8px 16px 14px}
+    .zbar span{color:var(--mute);font-size:14px;margin-right:auto;white-space:nowrap}
+    .zbar button{font:inherit;font-weight:600;min-height:44px;padding:8px 16px;border-radius:6px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+    .zbar button:hover{border-color:var(--gold);color:var(--gold)}
+    .zbar button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+    @media(max-width:600px){.zbar{gap:6px;padding:8px 10px 12px}.zbar button{padding:8px 11px}}
   </style>
 </head>
 <body>
@@ -33,7 +45,7 @@
     <b><img src="images/icon.png" alt="">Foundry Settlements</b>
     <a href="#features">Features</a>
     <a href="#bodies">Bodies</a>
-    <a href="#screens">Screenshots</a>
+    <a href="#screens">Gallery</a>
     <a href="#coming">Coming next</a>
     <a href="#mods">Mod support</a>
     <a href="#status">Status</a>
@@ -47,7 +59,7 @@
       <p class="lede">A colony simulator for Sunrise. Found a town, and your colonists build it, work it, eat, get hurt, heal and remember what happened to them.</p>
       <p class="note">93 of 266 tracked features done, 163 partly working, 10 not started (2026-12-20). No public download yet.</p>
       <div class="cta">
-        <a class="btn main" href="#screens">See the screenshots</a>
+        <a class="btn main" href="#screens">See the gallery</a>
         <a class="btn ghost" href="https://playsunrise.net">Get Sunrise</a>
       </div>
     </div></header>
@@ -103,28 +115,50 @@
     </div></section>
 
     <section class="band" id="screens"><div class="wrap">
-      <h2>Screenshots</h2>
-      <p class="note">All taken in game on Sunrise during testing, 2026-12-07. Some windows have changed since then. Click one to enlarge.</p>
+      <h2>Gallery</h2>
+      <p class="note">All taken in game on Sunrise during testing. Updated 2026-12-20. Click a picture to enlarge it, then use the arrow keys to move through the rest.</p>
+      <h3>Colony and building</h3>
+      <p class="note">Pick a hut, bring the materials, and a builder places it block by block.</p>
       <div class="gal">
         <figure class="wide"><img src="images/finished-residence-wide.jpg" alt="A finished timber and stone residence, built by a colonist" loading="lazy"><figcaption>A residence the builder finished on its own: 508 blocks, about 13 minutes.</figcaption></figure>
-        <figure class="wide"><img src="images/finished-residence.jpg" alt="Front of the residence with a double door and a wall torch" loading="lazy"><figcaption>The front: stone surround, double door, torch, full stair roof.</figcaption></figure>
-        <figure class="wide"><img src="images/partly-built-residence.jpg" alt="A residence halfway through construction, walls and roof going up" loading="lazy"><figcaption>Halfway there: the builder works through the blueprint block by block.</figcaption></figure>
-        <figure class="wide"><img src="images/fire-spreading.jpg" alt="Fire catching a wooden block next to a chest, with dark smoke" loading="lazy"><figcaption>Fire catches by fuel and flammability, smokes, and spreads to what's next to it.</figcaption></figure>
-        <figure class="wide"><img src="images/filth-types.jpg" alt="A row of filth types on a wooden floor: dirt, sand, blood, vomit, bile, ash, rubble" loading="lazy"><figcaption>Filth, from tracked-in dirt to blood and rubble. Each kind makes a room dirtier in its own way.</figcaption></figure>
-        <figure class="wide"><img src="images/fireplace-lit.jpg" alt="A lit stone fireplace at night" loading="lazy"><figcaption>A fireplace warms the room around it at night.</figcaption></figure>
-        <figure class="wide"><img src="images/townhall-overview.jpg" alt="Town hall overview window" loading="lazy"><figcaption>Town hall overview: colonists, happiness, food, beds, research, recent events.</figcaption></figure>
-        <figure class="wide"><img src="images/research-tree.jpg" alt="Research tree window" loading="lazy"><figcaption>Research: Civilian, Combat, Technology and Foundry branches.</figcaption></figure>
-        <figure><img src="images/townhall-citizens-body-sheet.jpg" alt="Citizens list" loading="lazy"><figcaption>Citizens list.</figcaption></figure>
-        <figure><img src="images/townhall-permissions.jpg" alt="Permissions window" loading="lazy"><figcaption>Ranks and what each may do.</figcaption></figure>
-        <figure><img src="images/prison-window.jpg" alt="Prison window" loading="lazy"><figcaption>Prison: faction, guilt, resistance, mood, actions.</figcaption></figure>
-        <figure><img src="images/body-sheet-fingers-toes.jpg" alt="Body sheet with fingers and toes" loading="lazy"><figcaption>Body sheet, down to each finger and toe.</figcaption></figure>
-        <figure><img src="images/operations-window.jpg" alt="Operations window" loading="lazy"><figcaption>Surgery orders.</figcaption></figure>
-        <figure><img src="images/hut-window-builder.jpg" alt="Builder hut window" loading="lazy"><figcaption>Builder hut.</figcaption></figure>
-        <figure><img src="images/work-orders.jpg" alt="Work orders window" loading="lazy"><figcaption>Work orders and requests.</figcaption></figure>
-        <figure><img src="images/room-window-residence.jpg" alt="Rooms window" loading="lazy"><figcaption>Rooms: beauty, cleanliness, warmth, value.</figcaption></figure>
-        <figure><img src="images/trade-window.jpg" alt="Trade window" loading="lazy"><figcaption>Trading with a visiting caravan.</figcaption></figure>
-        <figure><img src="images/stock-window.jpg" alt="Stock window" loading="lazy"><figcaption>Colony stock.</figcaption></figure>
-        <figure><img src="images/placed-part-block.jpg" alt="A body part placed as a block in a sealed case" loading="lazy"><figcaption>Body parts are placed as blocks (gore off: sealed case).</figcaption></figure>
+        <figure class="wide"><img src="images/residence-dusk.jpg" alt="A tall timber-framed house with a stone archway at dusk" loading="lazy"><figcaption>A timber-framed house and stone archway at dusk.</figcaption></figure>
+        <figure class="wide"><img src="images/finished-residence.jpg" alt="Front of the residence with a double door and a wall torch" loading="lazy"><figcaption>The front door: stone surround, wall torch, full stair roof.</figcaption></figure>
+        <figure class="wide"><img src="images/palette-huts.jpg" alt="Build palette showing about forty hut types, some locked" loading="lazy"><figcaption>The build palette, huts tab. Locked huts open up through research.</figcaption></figure>
+        <figure class="wide"><img src="images/palette-materials.jpg" alt="Material list for the Builder&#39;s Hut above the build palette" loading="lazy"><figcaption>Point at a hut to see every block it needs and how many you have.</figcaption></figure>
+        <figure class="wide"><img src="images/palette-furniture.jpg" alt="Furniture tab of the build palette with beds, tables, troughs and a billiards table" loading="lazy"><figcaption>Furniture: beds, prisoner cots, tables, feed troughs, even billiards.</figcaption></figure>
+      </div>
+      <h3>Paper colony windows</h3>
+      <p class="note">Huts, trade, ranks and bodies share one set of drawn windows.</p>
+      <div class="gal">
+        <figure><img src="images/trade-window-close.jpg" alt="Trade window listing bread and oak logs for sale by a caravan" loading="lazy"><figcaption>Trading with a visiting caravan. Finn does the talking.</figcaption></figure>
+        <figure><img src="images/hut-window-close.jpg" alt="Builder hut window with workers, orders and settings buttons" loading="lazy"><figcaption>A builder hut: workers, repairs, settings and open requests.</figcaption></figure>
+        <figure><img src="images/permissions-window.jpg" alt="Permissions window with ranks from owner to hostile" loading="lazy"><figcaption>Ranks from owner to hostile, and what each may do.</figcaption></figure>
+        <figure><img src="images/body-sheet-close.jpg" alt="Body sheet listing hand, fingers, leg, foot and toes with health bars" loading="lazy"><figcaption>The body sheet goes down to each finger and toe.</figcaption></figure>
+        <figure><img src="images/fabrication-bench.jpg" alt="Fabrication bench window offering a peg leg and a wooden hand" loading="lazy"><figcaption>The fabrication bench makes a peg leg or a wooden hand to order.</figcaption></figure>
+        <figure><img src="images/placed-part-block.jpg" alt="A body part placed as a block in a sealed case" loading="lazy"><figcaption>Body parts can be placed as blocks. With gore off, they sit in a sealed case.</figcaption></figure>
+      </div>
+      <h3>Kidnapping, raids and weapons</h3>
+      <p class="note">Raiders can carry a colonist off. You hear where they are, and you can go and get them back.</p>
+      <div class="gal">
+        <figure class="full"><img src="images/raider-outpost.jpg" alt="Raider outpost seen from above: red tents, a campfire, two guards and a caged colonist by a lake" loading="lazy"><figcaption>A raider outpost with two guards, a fire and the kidnapped colonist in a cage.</figcaption></figure>
+        <figure><img src="images/kidnapped-mood.jpg" alt="Mood page for Ada: my lover was kidnapped, minus 28" loading="lazy"><figcaption>Finn is taken, and Ada feels it: &minus;28 mood.</figcaption></figure>
+        <figure><img src="images/rumour-letter.jpg" alt="Rumour letter naming the faction, location, guards and days left to rescue Finn" loading="lazy"><figcaption>A rumour letter says who holds Finn, where, and for how long.</figcaption></figure>
+        <figure><img src="images/rescued-mood.jpg" alt="Mood page for Finn: rescued from captivity, plus 36" loading="lazy"><figcaption>Home again: &ldquo;Rescued from captivity&rdquo;, +36.</figcaption></figure>
+        <figure class="wide"><img src="images/raid-camp.jpg" alt="Barbarian raiders gathered around two smoking campfires on a plain" loading="lazy"><figcaption>Barbarians gather at their campfires before a raid.</figcaption></figure>
+        <figure class="wide"><img src="images/bows-drawn.jpg" alt="Three first-person views: short bow, recurve bow and greatbow, each drawn" loading="lazy"><figcaption>Short bow, recurve bow and greatbow, each drawn.</figcaption></figure>
+      </div>
+      <h3>Electricity and batteries</h3>
+      <p class="note">Make power, step it up or down, store it, and watch the load.</p>
+      <div class="gal">
+        <figure class="wide"><img src="images/palette-power.jpg" alt="Production tab with solar panel, generators, steam turbine, transformer and electric machines" loading="lazy"><figcaption>Solar panels, steam and combustion generators, transformers and electric machines.</figcaption></figure>
+        <figure class="wide"><img src="images/power-brownout.jpg" alt="Town hall orders window with a red brownout line and battery time left" loading="lazy"><figcaption>A brownout: no power coming in, and the batteries have about 17 seconds left.</figcaption></figure>
+      </div>
+      <h3>Fire, filth and survival</h3>
+      <p class="note">What goes wrong when nobody is looking after the place.</p>
+      <div class="gal">
+        <figure><img src="images/fire-spreading.jpg" alt="Fire catching a wooden block next to a chest, with dark smoke" loading="lazy"><figcaption>Fire catches by fuel and flammability, and spreads to what&#39;s next to it.</figcaption></figure>
+        <figure><img src="images/filth-types.jpg" alt="A row of filth types on a wooden floor: dirt, sand, blood, vomit, bile, ash, rubble" loading="lazy"><figcaption>Filth, from tracked-in dirt to blood and rubble.</figcaption></figure>
+        <figure><img src="images/fireplace-lit.jpg" alt="A lit stone fireplace at night" loading="lazy"><figcaption>A fireplace warms the room around it at night.</figcaption></figure>
       </div>
     </div></section>
 
@@ -225,15 +259,46 @@
       <p>The <a href="https://github.com/Joeypc6/FoundrySettlements-Sunrise/blob/main/NOTICE">NOTICE file</a> lists every copied or adapted file. The authors, ports and licences of supported mods are under <a href="#mods">Mod support</a>.</p>
     </div></section>
   </main>
-  <dialog id="zoom"><img alt=""></dialog>
+  <dialog id="zoom" aria-label="Enlarged picture">
+    <figure><img alt=""><figcaption aria-live="polite"></figcaption></figure>
+    <div class="zbar"><span></span><button type="button" data-step="-1">Prev</button><button type="button" data-step="1" autofocus>Next</button><button type="button" data-close>Close</button></div>
+  </dialog>
   <footer class="band" id="all-ports"><div class="wrap">
     <span>Foundry Settlements for Sunrise by Joeypc6</span>
     <span><a href="/">All Sunrise mods</a> · Built for <a href="https://playsunrise.net">Sunrise</a></span>
   </div></footer>
   <script>
-    const d=document.getElementById('zoom'),z=d.querySelector('img');
-    document.querySelectorAll('.gal img').forEach(i=>i.addEventListener('click',()=>{z.src=i.src;z.alt=i.alt;d.showModal()}));
-    d.addEventListener('click',()=>d.close());
+    (() => {
+      const box = document.getElementById('zoom'), pic = box.querySelector('img'), cap = box.querySelector('figcaption'), count = box.querySelector('.zbar span');
+      const shots = [...document.querySelectorAll('.gal img')];
+      let at = 0;
+      const show = i => {
+        at = (i + shots.length) % shots.length;
+        pic.src = shots[at].src;
+        pic.alt = shots[at].alt;
+        cap.textContent = shots[at].closest('figure').querySelector('figcaption').textContent;
+        count.textContent = `${at + 1} / ${shots.length}`;
+      };
+      const open = i => { show(i); box.showModal(); };
+      shots.forEach((img, i) => {
+        img.tabIndex = 0;
+        img.setAttribute('role', 'button');
+        img.addEventListener('click', () => open(i));
+        img.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(i); } });
+      });
+      box.addEventListener('click', e => {
+        const b = e.target.closest('button');
+        if (b && b.dataset.step) show(at + Number(b.dataset.step));
+        else if (b || e.target === box) box.close();
+      });
+      box.addEventListener('keydown', e => {
+        if (e.key === 'ArrowLeft') show(at - 1);
+        else if (e.key === 'ArrowRight') show(at + 1);
+        else return;
+        e.preventDefault();
+      });
+      box.addEventListener('close', () => shots[at].focus());
+    })();
   </script>
 </body>
 </html>
