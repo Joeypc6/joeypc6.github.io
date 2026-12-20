@@ -16,7 +16,10 @@
     .hero{background-image:url(images/finished-residence-wide.jpg)}
     .gal a{display:block}
     .gal figure{cursor:zoom-in}
-    #bodies .feat + h3{margin-top:2.25rem}
+    #bodies .feat + h3,#mods .feat + h3,#coming .feat + h3{margin-top:2.25rem}
+    .card .credit{margin-top:10px;font-size:14px}
+    #mods .note,#coming .note{margin-bottom:14px}
+    .card .credit,.prose li{overflow-wrap:anywhere}
     .parts{list-style:none;display:flex;flex-wrap:wrap;gap:10px;padding:0;margin:.5rem 0 1.2rem}
     .parts li{width:84px;text-align:center;font-size:.8rem}
     .parts img{image-rendering:pixelated;display:block;margin:0 auto 4px;background:rgba(255,255,255,.06);border-radius:6px;padding:6px}
@@ -42,7 +45,7 @@
       <span class="tag">In development</span>
       <h1>Foundry <span>Settlements</span></h1>
       <p class="lede">A colony simulator for Sunrise. Found a town, and your colonists build it, work it, eat, get hurt, heal and remember what happened to them.</p>
-      <p class="note">59 of 114 planned features done, 54 more partly working (2026-12-07). No public download yet.</p>
+      <p class="note">93 of 266 tracked features done, 163 partly working, 10 not started (2026-12-20). No public download yet.</p>
       <div class="cta">
         <a class="btn main" href="#screens">See the screenshots</a>
         <a class="btn ghost" href="https://playsunrise.net">Get Sunrise</a>
@@ -52,11 +55,18 @@
     <section class="band" id="features"><div class="wrap">
       <h2>What it does</h2>
       <div class="feat">
-        <div class="card"><h3>Builders that finish</h3><p>Place a hut and a builder clears the ground and builds it block by block from the blueprint. A level-1 builder finishes a residence in about 13 minutes; better builders work faster.</p></div>
-        <div class="card"><h3>Drawn colony windows</h3><p>Town hall, huts, research, work orders, rooms, stock, trade and prison are book-style windows with tabs, lists and buttons, built on MineColonies' window art.</p></div>
+        <div class="card"><h3>Builders that finish</h3><p>Place a hut and a builder clears the ground and builds it block by block from the blueprint. A level-1 builder finishes a residence in about 13 minutes; better builders work faster. Each one queues up to eight blocks ahead, which made timed test builds about 11% faster.</p></div>
+        <div class="card"><h3>Drawn colony windows</h3><p>Town hall, huts, research, work orders, rooms, stock, trade and prison are drawn windows with tabs, lists and buttons, in a paper style based on MineColonies' window art.</p></div>
         <div class="card"><h3>Research tree</h3><p>All 217 MineColonies research topics plus a Foundry branch (Masonry, Metallurgy, Husbandry, Medicine, Logistics), researched at the university.</p></div>
         <div class="card"><h3>Bodies and medicine</h3><p>Every colonist has a full body down to fingers and toes. Wounds bleed and get infected; doctors carry the downed to bed, treat them and run surgery orders.</p></div>
         <div class="card"><h3>Prisons and factions</h3><p>Capture raiders, lock them in cells, persuade, recruit, release or execute them. Guests can be arrested; factions remember what you did.</p></div>
+        <div class="card"><h3>Night raids</h3><p>Raids grow with your colony and arrive at night, over land or by ship. Five raider cultures bring their own gear. They climb walls, break doors and shoot fire arrows, and you can capture them.</p></div>
+        <div class="card"><h3>Kidnapping and rescue</h3><p>Raiders can carry off a colonist. Pay the ransom, or follow a rumour to the outpost where they're held, beat the guards and bring them home.</p></div>
+        <div class="card"><h3>Colony bows</h3><p>A short bow, a recurve bow and a greatbow, each with its own damage, range, warm-up and cooldown.</p></div>
+        <div class="card"><h3>Fire that spreads</h3><p>Every block burns by its own fuel and flammability. Fire grows, throws sparks, jumps with the wind, dries things out and dies in rain or snow. Spread and arson can be set in the config.</p></div>
+        <div class="card"><h3>Dirt and cleaning</h3><p>Colonists and animals track in dirt; blood, vomit, ash and rubble pile up in layers. Filth makes rooms uglier, spoils kitchens and infects wounds. Cleaners work room by room by priority.</p></div>
+        <div class="card"><h3>Repairing the damage</h3><p>Building blocks lost to fire, explosions, mobs or raiders are remembered and shown as see-through ghosts. You can fill them in yourself or leave them to a builder.</p></div>
+        <div class="card"><h3>Batteries and buffers</h3><p>Rechargeable batteries in three voltage tiers, plus a single-use one. Battery buffers store power for the colony, and colonists haul charged batteries between them.</p></div>
         <div class="card"><h3>Rooms, comfort and food</h3><p>Rooms are scanned for beauty, cleanliness, warmth and size. Food and body parts rot unless kept in an ice box; colonists clean up messes.</p></div>
         <div class="card"><h3>Moods and memories</h3><p>Colonists mourn deaths, notice corpses, and react to rescues, banishments and losses. Graves and an undertaker deal with the dead.</p></div>
         <div class="card"><h3>Permissions and multiplayer</h3><p>Ranks decide who may enter, build, open containers or manage huts. Every click is checked on the server.</p></div>
@@ -69,6 +79,7 @@
       <h2>Dismemberment and organs</h2>
       <div class="feat">
         <div class="card"><h3>Limbs can be lost</h3><p>Hits land on a body part by how much of the body it covers. A destroyed arm, hand, finger, leg, foot, toe, eye, ear, nose or jaw is gone for good: the colonist works, walks or sees worse, and the model shows it missing with a bandaged stump or eyepatch. A colonist with no legs sits lower to the ground, and armour is never drawn on a missing limb.</p></div>
+        <div class="card"><h3>Crawling</h3><p>A colonist who can't walk, with no legs or a broken spine, goes down but still crawls to a bed if an arm works.</p></div>
         <div class="card"><h3>Harvestable organs</h3><p>Doctors run surgery orders to remove parts and organs (heart, lungs, liver, kidneys, stomach and the limbs above) from colonists, prisoners or fresh corpses. A removed part is a real item you carry in hand, can place as a block, and can transplant into someone else.</p></div>
         <div class="card"><h3>Bleeding and clotting</h3><p>Untended wounds bleed, and the bleeding slows as the blood clots: a small cut stops by itself within hours, a deep wound bleeds for much longer, and a stump keeps bleeding until a doctor tends it. Blood loss lowers consciousness step by step until the colonist goes down, and losing all of it kills.</p></div>
         <div class="card"><h3>Parts rot</h3><p>Body parts rot like food unless stored below 0 &deg;C in an ice box or freezer. A doctor fetches the part for an install order and says so when it is missing or rotten.</p></div>
@@ -93,7 +104,7 @@
 
     <section class="band" id="screens"><div class="wrap">
       <h2>Screenshots</h2>
-      <p class="note">All taken in game on Sunrise during testing, 2026-12-07. Click one to enlarge.</p>
+      <p class="note">All taken in game on Sunrise during testing, 2026-12-07. Some windows have changed since then. Click one to enlarge.</p>
       <div class="gal">
         <figure class="wide"><img src="images/finished-residence-wide.jpg" alt="A finished timber and stone residence, built by a colonist" loading="lazy"><figcaption>A residence the builder finished on its own: 508 blocks, about 13 minutes.</figcaption></figure>
         <figure class="wide"><img src="images/finished-residence.jpg" alt="Front of the residence with a double door and a wall torch" loading="lazy"><figcaption>The front: stone surround, double door, torch, full stair roof.</figcaption></figure>
@@ -118,69 +129,100 @@
     </div></section>
 
     <section class="band" id="coming"><div class="wrap">
-      <h2>Features to be added</h2>
-      <p class="note">Working in tests, now being checked in game:</p>
+      <h2>In progress and planned</h2>
+      <h3>In progress</h3>
+      <p class="note">Partly working. Most of this has automated tests but hasn't been proven in game yet.</p>
       <div class="feat">
-        <div class="card"><h3>Fire that spreads</h3><p>Every block burns by its own fuel and flammability. Fire grows, throws sparks, jumps with the wind, dries things out and dies in rain or snow. Spread and arson can be set in the config.</p></div>
-        <div class="card"><h3>Dirt and cleaning</h3><p>Colonists and animals track in dirt; blood, vomit, ash and rubble pile up in layers. Filth makes rooms uglier, spoils kitchens and infects wounds, and cleaners work room by room by priority.</p></div>
-        <div class="card"><h3>Crawling</h3><p>A colonist who can't walk, with no legs or a broken spine, is downed but still crawls to a bed if an arm works.</p></div>
-        <div class="card"><h3>World factions</h3><p>Nine factions per world, each with a leader, beliefs, colours, a banner and a tech level, named from the world seed. The world slowly grows more dangerous as your colony grows.</p></div>
-        <div class="card"><h3>Night raids</h3><p>Raids scale with your colony: five raider cultures with their own gear, more armour and weapons as the world advances, and raiders you can capture.</p></div>
-        <div class="card"><h3>Repairing the damage</h3><p>Blocks lost to fire, explosions, mobs or raiders are remembered and shown as see-through ghosts, so players or colonists can rebuild them.</p></div>
-        <div class="card"><h3>Colonies on the map</h3><p>With a minimap installed, your colony's land shows in its colour with its name, plus raids, fires and faction colonies you have visited.</p></div>
+        <div class="card"><h3>World factions</h3><p>Nine factions per world, each with a leader, beliefs, colours, a banner and a tech level, named from the world seed. Goodwill moves with trade, gifts and how you treat their people.</p></div>
+        <div class="card"><h3>Animals and an Animal Handler</h3><p>Tame, train, feed, milk, shear, slaughter and rescue animals. Tamed animals get hungry, bond with their handler and fight for your colony. Other mods' animals can join through data alone.</p></div>
+        <div class="card"><h3>Mobs with a role</h3><p>Creepers stay neutral until hit. Zombies and spiders can be tamed once downed. Witches and piglins trade. Each mob's spawning and behaviour can be set in the config.</p></div>
+        <div class="card"><h3>Electricity</h3><p>Cables, transformers, steam, combustion and solar generators, electric machines and an Electrician who repairs them. Overloaded cables burn and the wrong voltage destroys machines.</p></div>
+        <div class="card"><h3>Requests from colonists</h3><p>Colonists ask for better food, more beds, another forge or a new direction for the colony. They also ask before crafting a missing block for the first time.</p></div>
+        <div class="card"><h3>Smarter movement</h3><p>Colonists take only jobs they can walk to, climb out of holes and closed rooms, and stay off building sites when idle.</p></div>
+        <div class="card"><h3>Build menu</h3><p>A Build window with a placement preview, furniture, storage zones, a list of placed orders and a tool to take buildings down.</p></div>
+        <div class="card"><h3>Medicine, burns and crops</h3><p>Three levels of medicine, a healing herb, burns for colonists and players, and new crops: rice, corn, strawberries and soybeans.</p></div>
+        <div class="card"><h3>Families</h3><p>Colonists arrive with relatives, fall in love and have children, who grow up in the colony.</p></div>
+        <div class="card"><h3>Ores and weapons</h3><p>Steel, plasteel, uranium, silver and jade, with knives, swords, spears, axes, maces, clubs and warhammers. Damage types decide how a wound bleeds and hurts.</p></div>
+        <div class="card"><h3>Your colonists replace villagers</h3><p>Vanilla villages, villagers and wandering traders make way for Foundry's settlements, visitors and caravans. Villagers in old worlds turn into colonists.</p></div>
+        <div class="card"><h3>Infestations and the undead</h3><p>Insect hives grow under mountains and deep mining can wake them. Bodies left unburied can rise at night, so graves matter.</p></div>
       </div>
-      <p class="note">Planned:</p>
+      <h3>Planned</h3>
+      <p class="note">Not built yet.</p>
       <div class="feat">
-        <div class="card"><h3>Animals and an Animal Handler</h3><p>A new Animal Handler profession and skill. Tame, train, feed, milk, shear, slaughter and rescue animals; tamed animals get hungry, bond with their handler and fight for your colony. Animals can be knocked out, and dead animals leave a body to butcher. Taming works with other mods' animals through data alone.</p></div>
-        <div class="card"><h3>Every mob reworked</h3><p>Farm animals, pets and wild animals get colony roles. Creepers become neutral beasts that explode when attacked or killed, and tamed ones give a new fuel, Chemfuel, plus gunpowder. Every mob's spawning and behaviour can be set in the config.</p></div>
-        <div class="card"><h3>Infestations</h3><p>Insect hives grow in caves and under mountains, guarded by giant spiders and scarabs. Clearing them is a colony job.</p></div>
-        <div class="card"><h3>Undead nights</h3><p>Bodies left unburied can rise at night, so graves matter. Infected colonists can be cured by a doctor.</p></div>
-        <div class="card"><h3>Golems, factions and events</h3><p>Buildable golem defenders, helper haulers, a Nether trading faction, ancient danger sites, and events like animal stampedes and herd migrations.</p></div>
-        <div class="card"><h3>Your colonists replace villagers</h3><p>Vanilla villages, villagers and wandering traders are gone; Foundry's colonies, visitors and trader caravans take their place. Villagers in old worlds turn into colonists.</p></div>
-        <div class="card"><h3>Kidnapping and rescue</h3><p>Raiders can carry off your colonists, and you can mount a rescue.</p></div>
-        <div class="card"><h3>More of everything</h3><p>The rest of the raid system, faction diplomacy, sterile tiles for hospitals, and more ways to make filth and clean it.</p></div>
+        <div class="card"><h3>Clearing hives</h3><p>Hive insects with their own stats, and guards who clear a hive as a colony job.</p></div>
+        <div class="card"><h3>Golems and helpers</h3><p>Iron golem defenders, snow golem turrets and Allay haulers.</p></div>
+        <div class="card"><h3>Stampedes and migrations</h3><p>Rampaging packs, animals gone mad, herds passing through and nights when the undead attack.</p></div>
+        <div class="card"><h3>Illager raiders</h3><p>A sixth raider culture, with patrol scouts and outposts as its bases.</p></div>
+        <div class="card"><h3>Colony against colony</h3><p>Raids between two players' colonies, only when both agree. The opt-in and protection rules are written; the raid itself isn't.</p></div>
+        <div class="card"><h3>Friends and mentors</h3><p>Colonists who visit a recovering friend, and masters who teach apprentices (<a href="https://github.com/Joeypc6/FoundrySettlements-Sunrise/issues/747">#747</a>, <a href="https://github.com/Joeypc6/FoundrySettlements-Sunrise/issues/749">#749</a>).</p></div>
       </div>
     </div></section>
 
-    <section class="band" id="mods"><div class="wrap prose">
-      <h2>Mod support</h2>
-      <p>Foundry Settlements runs on its own. These mods are optional, and Foundry adds to them when they are installed:</p>
-      <ul>
-        <li><b>Jade</b>: hut cards with building, level and workers, colonist and room details, and toggles for each.</li>
-        <li><b>Frontier</b> (minimap): colony land, raids, fires and visited faction colonies on the map.</li>
-        <li><b>Carry On</b>: carry downed colonists, prisoners, bodies and knocked-out or tamed animals to a bed, cell or grave. What can be carried is set in the config and changes live.</li>
-        <li><b>Traveler's Titles</b>: an "Entering &lt;colony&gt;" title when you walk into a colony you know.</li>
-      </ul>
-      <p>The Frontier, Carry On and Traveler's Titles support needs updated versions of those mods, which are on the way.</p>
-      <h3>Built with</h3>
-      <ul>
-        <li>MineColonies: buildings, styles, windows and research</li>
-        <li>Jade</li>
-        <li>Frontier</li>
-        <li>Carry On</li>
-        <li>Traveler's Titles</li>
-      </ul>
+    <section class="band" id="mods"><div class="wrap">
+      <h2>Mod support &amp; integrations</h2>
+      <p>Foundry Settlements runs on its own. Every mod below is optional, isn't bundled with Foundry and belongs to its authors. Support for each one is Foundry's own work and isn't endorsed by the original authors.</p>
+      <h3>Working in game</h3>
+      <p class="note">Implemented and proven in test runs on Sunrise.</p>
+      <div class="feat">
+        <div class="card"><h3>Jade</h3><p>Look at a colonist to see job, level, mood, food and rest, or at an animal for its owner, training and hunger. Newer hut cards, room details and mob lines are written but not yet proven in game.</p><p class="credit">By <a href="https://github.com/Snownee/Jade">Snownee</a>. Sunrise port: <a href="https://github.com/Joeypc6/Jade-Sunrise">Joeypc6</a>, after arismoko. CC BY-NC-SA 4.0.</p></div>
+        <div class="card"><h3>Frontier</h3><p>Minimap and world map: your colony's land in its colour with its name, plus markers for raids, fires and the camp where a captive is held. Visited faction colonies are still being checked. It needs a Frontier version that isn't public yet.</p><p class="credit">By <a href="https://github.com/Zekrenlight/frontier">Zekrenlight</a>, made for Sunrise. MIT.</p></div>
+        <div class="card"><h3>Carry On</h3><p>Carry downed colonists and prisoners to a bed or cell, and downed, dead or tamed animals where you need them. Colony permissions apply, and the config sets what can be carried.</p><p class="credit">By <a href="https://github.com/Tschipp/CarryOn">Tschipp, Purplicious_Cow and cy4n</a>. 26.3 port by lavoide; Sunrise port by arismoko, maintained by <a href="https://github.com/Joeypc6/CarryOn-Sunrise">Joeypc6</a>. LGPL-3.0.</p></div>
+        <div class="card"><h3>Iron Furnaces</h3><p>Smiths' huts are built with iron, gold and diamond furnaces from level 3 up, and the smith smelts in them.</p><p class="credit">By <a href="https://github.com/Qelifern/IronFurnaces">Qelifern (pizzaatime), XenoMustache and Astryxion</a>. Sunrise port: <a href="https://github.com/Joeypc6/IronFurnaces-Sunrise">Joeypc6</a>, after arismoko. GPL-3.0.</p></div>
+        <div class="card"><h3>Iron Chests</h3><p>Huts are built with iron, gold and diamond chests from level 3 up.</p><p class="credit">By <a href="https://github.com/progwml6/ironchest">cpw</a>, from an original idea by Lishid; <a href="https://github.com/GTNewHorizons/ironchest">1.7.10 version</a> by Alkalus and GT: New Horizons. Sunrise port: <a href="https://github.com/Joeypc6/IronChests-Sunrise">Joeypc6</a>. GPL-3.0.</p></div>
+      </div>
+      <h3>In the code, not yet proven in game</h3>
+      <p class="note">Implemented and covered by automated tests. In-game checks are still to come.</p>
+      <div class="feat">
+        <div class="card"><h3>Storage Drawers</h3><p>Haulers' huts use oak drawers in place of barrels from level 2 up.</p><p class="credit">By <a href="https://github.com/jaquadro/StorageDrawers">Justin Aquadro (jaquadro)</a>, MIT; <a href="https://github.com/GTNewHorizons/StorageDrawers">1.7.10 fork</a> by the GTNH Team, LGPL-3.0. Sunrise port: <a href="https://github.com/Joeypc6/StorageDrawers-Sunrise">Joeypc6</a>. LGPL-3.0.</p></div>
+        <div class="card"><h3>Traveler's Titles</h3><p>An "Entering &lt;colony&gt;" title when you walk into a colony you know.</p><p class="credit">By <a href="https://github.com/YUNG-GANG/Travelers-Titles">YUNG (YUNGNICKYOUNG)</a>. Sunrise port by arismoko, maintained by <a href="https://github.com/Joeypc6/TravelersTitles-Sunrise">Joeypc6</a>. LGPL-3.0.</p></div>
+        <div class="card"><h3>Sunrise Creatures</h3><p>Thirteen creatures from the series get a place in colony life. Crocodiles and scorpions can be tamed, great auks and flying fish can be hunted, and jellyfish count as a threat. Creatures with their own taming keep it.</p><p class="credit">By <a href="https://github.com/EAnathos/sunrise-creatures">EAnathos</a>, who gave written permission for this integration. It is unofficial: not made or endorsed by EAnathos. Code: PolyForm Noncommercial 1.0.0. Artwork: all rights reserved by EAnathos.<br>Required Notice: Copyright (c) 2026 EAnathos (https://github.com/EAnathos/sunrise-creatures)</p></div>
+        <div class="card"><h3>Power from other mods</h3><p>A one-way converter turns RF from any mod that uses Sunrise's energy system into Foundry's electricity, at a 25% loss. It needs no particular mod.</p></div>
+      </div>
+      <h3>Planned</h3>
+      <p class="note">The main work is still ahead. For the first seven, Foundry can already use one of the mod's blocks in a hut, but only automated tests cover that and the game tests are on hold.</p>
+      <div class="feat">
+        <div class="card"><h3>Applied Energistics 2</h3><p>A networked colony: cables under the roads, a terminal in every building, and cells that keep food, organs and corpses fresh (<a href="https://github.com/Joeypc6/FoundrySettlements-Sunrise/issues/233">#233</a>). Today: an ME controller in the top operator's hut, and reading of AE2 and AdvancedAE recipes.</p><p class="credit">By <a href="https://github.com/AppliedEnergistics/Applied-Energistics-2">TeamAppliedEnergistics</a> (AlgorithmX2 et al.; textures and models with Ridanisaurus Rid). Sunrise port: <a href="https://github.com/Joeypc6/AE2-Sunrise">Joeypc6</a>; parity by nugwa628. Code LGPL-3.0, art CC BY-NC-SA 3.0.<br>AdvancedAE by <a href="https://github.com/pedroksl/AdvancedAE">pedroksl</a>, with base models and textures by Jm3. LGPL-3.0.</p></div>
+        <div class="card"><h3>Powah</h3><p>Power stations run by machine operators. Today: a basic energy cell in the operator's hut, and reading of energizing recipes.</p><p class="credit">By <a href="https://github.com/owmii/Powah">owmii</a>. Sunrise port: <a href="https://github.com/Joeypc6/Powah-Sunrise">Joeypc6</a>. LGPL-3.0.</p></div>
+        <div class="card"><h3>GregTech 5 Unofficial</h3><p>A steam-age workshop. Today: a steam alloy smelter in the operator's hut.</p><p class="credit">By <a href="https://github.com/GTNewHorizons/GT5-Unofficial">GT: New Horizons and contributors</a>, from GregTech by GregoriusT. Sunrise port: <a href="https://github.com/Joeypc6/GregTech5Unofficial-Sunrise">Joeypc6</a>. LGPL-3.0.</p></div>
+        <div class="card"><h3>Tinkers' Construct</h3><p>A smeltery run by smiths. Today: a crafting station in the smith's hut.</p><p class="credit">By <a href="https://github.com/SlimeKnights/TinkersConstruct">SlimeKnights</a> (mDiyo, boni, KnightMiner and contributors). Sunrise port: <a href="https://github.com/Joeypc6/TinkersConstruct-Sunrise">Joeypc6</a>. MIT.</p></div>
+        <div class="card"><h3>Blood Magic</h3><p>An altar room. Today: a Blood Altar in the doctor's hut.</p><p class="credit">By <a href="https://github.com/WayofTime/BloodMagic">WayofTime</a> and contributors (MystChonky, StellaNera, VT-14, Wrincewind). Sunrise port: <a href="https://github.com/Joeypc6/BloodMagic-Sunrise">Joeypc6</a>. CC BY 4.0.</p></div>
+        <div class="card"><h3>Ender IO</h3><p>A machine facility. Today: a Stirling generator in the operator's hut.</p><p class="credit">By <a href="https://github.com/SleepyTrousers/EnderIO-1.5-1.12">the Ender IO team</a> (CrazyPants, tterrag, HenryLoenwind, MatthiasM, CyanideX, EpicSquid and contributors). Sunrise port: <a href="https://github.com/Joeypc6/EnderIO-Sunrise">Joeypc6</a>. Code CC0 1.0; some sounds CC BY 3.0 or CC BY-NC 3.0.</p></div>
+        <div class="card"><h3>Sunny Evolution</h3><p>A late-game facility. Today: a charging station in the operator's hut.</p><p class="credit">By <a href="https://github.com/Joeypc6/SunnyEvolution-Sunrise">Joeypc6</a>, PolyForm Shield 1.0.0 with the Sunrise Additional Terms. Art and sounds from <a href="https://github.com/Draconic-Inc/Draconic-Evolution">Draconic Evolution</a> by brandon3055 and contributors, CC BY-NC-SA 4.0.</p></div>
+        <div class="card"><h3>Just Enough Items (JEI)</h3><p>Colonists will craft any item, modded ones included, by working down the recipe tree the way a player does with JEI (<a href="https://github.com/Joeypc6/FoundrySettlements-Sunrise/issues/706">#706</a>). The recipe reader and planner are written; running other mods' machines isn't.</p><p class="credit">By <a href="https://github.com/mezz/JustEnoughItems">mezz</a>. Sunrise port: <a href="https://github.com/Joeypc6/JEI-Sunrise">Joeypc6</a>. MIT.</p></div>
+        <div class="card"><h3>GuideME</h3><p>Foundry's in-game guide as GuideME pages. Nothing is built yet.</p><p class="credit">From <a href="https://github.com/AppliedEnergistics/GuideME">GuideME</a> and the AE2 guidebook by the Applied Energistics 2 team. Sunrise port: <a href="https://github.com/Joeypc6/GuideME-Sunrise">Joeypc6</a>. LGPL-3.0.</p></div>
+      </div>
+      <p class="note" style="margin-top:18px">A tutorial for playing Foundry together with Carry On, Traveler's Titles, Jade and Frontier is planned too (<a href="https://github.com/Joeypc6/FoundrySettlements-Sunrise/issues/667">#667</a>).</p>
     </div></section>
 
     <section class="band" id="status"><div class="wrap prose">
       <h2>Status</h2>
       <dl class="status">
         <dt>Version</dt><dd>0.1.0, in development</dd>
-        <dt>Features</dt><dd>59 of 114 done, 54 partly working</dd>
-        <dt>Tests</dt><dd>1,488 automated tests, plus in-game test rounds on Sunrise</dd>
+        <dt>Features</dt><dd>93 of 266 done, 163 partly working, 10 not started (2026-12-20)</dd>
+        <dt>Tests</dt><dd>4,111 automated tests (4,074 Rust unit tests, 9 asset and data tests, 28 Python tests), plus in-game test rounds on Sunrise</dd>
         <dt>Download</dt><dd>Not yet released</dd>
       </dl>
+      <p>The <a href="https://github.com/Joeypc6/FoundrySettlements-Sunrise/blob/main/FEATURES.md">feature list</a> has grown from 114 entries to 266 since 7 December, so the share that is done is lower even though more works. One further entry, buildings for seven other mods, is on hold and not counted. A feature counts as done only with an in-game run or, for pure logic, a unit test.</p>
       <h3>Known gaps</h3>
       <ul>
-        <li>Raids are being built; until they're finished, raider kidnappings have nothing to trigger them.</li>
-        <li>The per-player gore models wait for the next Sunrise build; until then everyone sees the neutral style.</li>
+        <li>Most of the animal, mob, village and electricity work has automated tests but hasn't been played through yet.</li>
+        <li>Foundry needs a newer Sunrise build than the public ones, so there is nothing to install yet.</li>
+        <li>The map features need a marker feature that public Frontier doesn't have yet. It is <a href="https://github.com/Zekrenlight/frontier/pull/2">proposed to Frontier</a>.</li>
+        <li>Sterile hospital tiles can be crafted before they are researched, until <a href="https://github.com/sunrise-org/sunrise/issues/8302">a Sunrise change</a> lands.</li>
         <li>Corpses don't switch with the gore setting yet.</li>
       </ul>
     </div></section>
 
     <section class="band" id="about"><div class="wrap prose">
-      <h2>About</h2>
-      <p>Foundry Settlements is a colony mod for <a href="https://playsunrise.net">Sunrise</a> by Joeypc6. Its buildings, windows and research follow <a href="https://github.com/ldtteam/minecolonies">MineColonies</a> by ldtteam, and it contains files copied from MineColonies, so it is licensed under the GNU GPL version 3. Its colonist simulation (bodies, moods, rooms, temperature, food) is inspired by colony-sim games.</p>
+      <h2>About and credits</h2>
+      <p>Foundry Settlements is a colony mod for <a href="https://playsunrise.net">Sunrise</a> by Joeypc6. Its colonist simulation (bodies, moods, rooms, temperature, food) is inspired by colony-sim games. It contains files copied from MineColonies, so it is licensed under the GNU GPL version 3. The source is <a href="https://github.com/Joeypc6/FoundrySettlements-Sunrise">on GitHub</a>.</p>
+      <h3>Built with</h3>
+      <ul>
+        <li><b><a href="https://github.com/ldtteam/minecolonies">MineColonies</a></b> by ldtteam and contributors, GPL-3.0: buildings and their styles, citizen and raider models, window art, research, raids, ships and abandoned colonies.</li>
+        <li><b><a href="https://github.com/SlimeKnights/TinkersConstruct">Tinkers' Construct</a></b>, Copyright (c) 2022 SlimeKnights, MIT: the 50 material melee weapon textures are composed and recoloured from its tool textures.</li>
+        <li><b><a href="https://github.com/GTNewHorizons/GT5-Unofficial">GregTech 5 Unofficial</a></b> by GT: New Horizons and contributors: the electricity and battery figures follow it.</li>
+      </ul>
+      <p>The <a href="https://github.com/Joeypc6/FoundrySettlements-Sunrise/blob/main/NOTICE">NOTICE file</a> lists every copied or adapted file. The authors, ports and licences of supported mods are under <a href="#mods">Mod support</a>.</p>
     </div></section>
   </main>
   <dialog id="zoom"><img alt=""></dialog>
